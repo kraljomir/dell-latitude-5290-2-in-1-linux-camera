@@ -1,0 +1,23 @@
+# Compiled binaries and kernel build artifacts
+*.so
+*.ko
+*.ko.zst
+*.o
+*.mod
+*.mod.c
+*.cmd
+Module.symvers
+modules.order
+.tmp_versions/
+
+# Build directories
+build/
+build-*/
+__pycache__/
+
+# Local backups and diagnostics
+*.bak
+*.orig
+*.log
+*.tar.gz
+rc2-backup/

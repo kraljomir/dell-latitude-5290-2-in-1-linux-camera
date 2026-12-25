@@ -1,0 +1,3 @@
+# Known limitations
+
+See README for supported versions and hardware. Global resolution filtering is not a general libcamera fix; arbitrary requests can still fail. The IPU3 geometry and buffer-cache assertions remain unresolved. Rear camera, Secure Boot enabled, other distributions and clean installation/rollback are untested. ACPI lax enforcement is system-wide and optional, not silently configured. The kernel source provenance and license review must be completed before public distribution; preserve all upstream notices. New script/document licensing is proposed MIT, subject to maintainer approval. No claim of upstream acceptance is made.

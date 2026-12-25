@@ -1,0 +1,17 @@
+This project contains components distributed under
+different open-source licenses.
+
+GPL-2.0-only:
+  - Kernel sources and build files
+  - Installation and management scripts
+  - Project documentation
+
+MIT:
+  - PipeWire/libcamera source patch
+
+Full license texts are available in LICENSES/.
+
+Original copyright and attribution notices are retained.
+See docs/provenance.md for source origins and modifications.
+
+This software is experimental and provided without warranty.
