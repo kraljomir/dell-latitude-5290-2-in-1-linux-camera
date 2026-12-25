@@ -32,10 +32,22 @@ Revert any manually applied GRUB or browser changes separately. Installed build 
 The PipeWire patch applies to all libcamera devices on the machine, advertises fixed rates, and filters enumeration rather than enforcing all possible requests. It does not repair the underlying libcamera geometry or buffer-cache assertions. Rear camera untested. Missing sensor calibration may affect image quality. Package updates may replace the plugin; do not hold security updates. Never reuse a binary built for a different package version.
 
 ## Licensing
-Kernel source retains original GPL-2.0 notices (GPL-2.0-only license text included). PipeWire patch targets MIT-licensed source by Collabora and Wim Taymans. See LICENSES/. New scripts and documentation are proposed under MIT, subject to maintainer approval before publication. Exact upstream kernel source provenance and final licensing review remain release blockers.
 
+This project contains components under different licenses:
 
-See [validation record](docs/validation.md) and [source provenance](docs/provenance.md).
+- Kernel sources and derived build files: GPL-2.0-only.
+- Installation scripts and project documentation: GPL-2.0-only.
+- PipeWire/libcamera patch: MIT.
+
+Original copyright and attribution notices are preserved.
+Full license texts are available in [LICENSES/](LICENSES/).
+
+The immediate kernel source repository and commit have
+been identified and verified against the local source files.
+The precise original mainline Linux revision remains unknown.
+
+See the [validation record](docs/validation.md) and
+[source provenance](docs/provenance.md) for details.
 
 ## Credits and acknowledgements
 
